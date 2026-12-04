@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LA SHOPEACE</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="login" class="login"><b style="font-size:22px">LA SHOPEACE</b><span class="m">Register first, then log in to shop.</span>
+<input id="u" placeholder="Username" autocomplete="username"><input id="p" type="password" placeholder="Password" autocomplete="current-password">
+<button class="p" onclick="doLogin(false)">Log in</button><button onclick="doRegister()">Register</button></div>
+<div id="app" class="hide"><header><b>LA SHOPEACE</b><span class="sp"></span><button onclick="show('shop')">Shop</button><button onclick="show('wish')">Wishlist <span id="wc">0</span></button><button onclick="show('cart')">Cart <span id="cc">0</span></button><button onclick="show('orders')">Orders</button><button onclick="logout()">Log out</button></header>
+<main>
+<section id="shop"><div class="bar"><input class="q" id="q" placeholder="Search products"><input id="mn" type="number" placeholder="Min price"><input id="mx" type="number" placeholder="Max price">
+<select id="rt"><option value="0">Any rating</option><option value="3">3+ stars</option><option value="4">4+ stars</option><option value="4.5">4.5+ stars</option></select>
+<select id="st"><option value="">All shops</option><option value="local">Local</option><option value="overseas">Overseas</option><option value="official">Official</option></select>
+<select id="so"><option value="">Sort</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option><option value="rating_desc">Rating</option></select><button class="p" onclick="load(0)">Apply</button></div>
+<div id="recs"></div><h2>Best sellers</h2><div id="best" class="grid"></div><h2>All products</h2><div id="list" class="grid"></div><p><button id="more" onclick="load(PAGE+1)">Load more</button></p></section>
+<section id="wish" class="hide"></section><section id="cart" class="hide"></section><section id="orders" class="hide"></section></main></div><div id="toast"></div>
+<script src="common.js"></script><script src="app.js"></script></body></html>

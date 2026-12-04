@@ -1,0 +1,3 @@
+# LA SHOPEACE uses only the Python standard library for local development (SQLite).
+# Uncomment the next line only if you use PostgreSQL on Neon:
+# psycopg2-binary
