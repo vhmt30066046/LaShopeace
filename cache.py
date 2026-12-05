@@ -1,4 +1,4 @@
-# Cache Service: cache-aside bằng Hash Map tự viết (hot products, sessions, cart snapshots)
+# Cache Service: cache-aside with self-written Hash Map (hot products, sessions, cart snapshots)
 from dsa.hash_map import HashMap
 
 CACHE = HashMap(2048)
