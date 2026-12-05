@@ -1,4 +1,4 @@
-# User Authorization and Session Service: đăng ký, đăng nhập, token trong Hash Map
+# User Authorization and Session Service: registration, login, and tokens stored in a Hash Map
 import hashlib, secrets
 from dsa.hash_map import HashMap
 import data.database as db
