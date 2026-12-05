@@ -1,4 +1,4 @@
-# Mảng động tự viết: tự tăng kích thước, không dùng list.append
+# Automatic table generation: automatic size adjustment, without using list.append
 class DynArray:
     def __init__(s):
         s.a = [None] * 8
