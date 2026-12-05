@@ -1,4 +1,4 @@
-# Sản phẩm: index in-memory, tìm kiếm/lọc/sắp xếp (Filter and Sort Engine), cache-aside
+## Product: in-memory indexing, search/filter/sort engine, cache-aside
 from dsa.array import DynArray
 from dsa.hash_map import HashMap
 from dsa.max_heap import MaxHeap
