@@ -1,4 +1,4 @@
-# Cart and Wishlist Manager: thêm/xóa, đếm, tổng tiền, Undo (Hash Map + Stack)
+# Cart and Wishlist Manager: add/remove, count, total price, Undo (Hash Map + Stack)
 from dsa.hash_map import HashMap
 from dsa.stack import Stack
 from dsa.array import DynArray
